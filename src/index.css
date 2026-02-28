@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 10% 4%;
+    --foreground: 240 10% 92%;
+
+    --card: 240 10% 7%;
+    --card-foreground: 240 10% 92%;
+
+    --popover: 240 10% 7%;
+    --popover-foreground: 240 10% 92%;
+
+    --primary: 145 63% 42%;
+    --primary-foreground: 240 10% 4%;
+
+    --secondary: 240 10% 12%;
+    --secondary-foreground: 240 10% 80%;
+
+    --muted: 240 10% 14%;
+    --muted-foreground: 240 8% 55%;
+
+    --accent: 240 10% 14%;
+    --accent-foreground: 240 10% 92%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 8% 16%;
+    --input: 240 8% 16%;
+    --ring: 145 63% 42%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 240 10% 5.5%;
+    --sidebar-foreground: 240 10% 92%;
+    --sidebar-primary: 145 63% 42%;
+    --sidebar-primary-foreground: 240 10% 4%;
+    --sidebar-accent: 240 10% 10%;
+    --sidebar-accent-foreground: 240 10% 92%;
+    --sidebar-border: 240 8% 14%;
+    --sidebar-ring: 145 63% 42%;
+
+    --spotify-green: #1DB954;
+    --spotify-green-dim: #178a40;
+    --surface-elevated: hsl(240 10% 10%);
+    --surface-overlay: hsl(240 10% 8%);
+    --glow-green: 0 0 20px rgba(29, 185, 84, 0.15);
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+    --info: 210 100% 52%;
+    --info-foreground: 0 0% 98%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Manrope', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sora', sans-serif;
+  }
+
+  code, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .glow-green {
+    box-shadow: var(--glow-green);
+  }
+
+  .glow-green-strong {
+    box-shadow: 0 0 30px rgba(29, 185, 84, 0.25), 0 0 60px rgba(29, 185, 84, 0.08);
+  }
+
+  .text-gradient-green {
+    background: linear-gradient(135deg, #1DB954, #1ed760);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-grid-pattern {
+    background-image:
+      linear-gradient(rgba(29, 185, 84, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(29, 185, 84, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(240 8% 20%) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(240 8% 20%);
+    border-radius: 3px;
+  }
+}
